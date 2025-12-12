@@ -1,0 +1,75 @@
+{
+  "name": "Wave 1 - Multiple Target Types",
+  "description": "Demonstrates using different target types in a wave",
+  "targets": [
+    {
+      "spawnTime": 0,
+      "targetType": 0,
+      "startX": -3,
+      "startZ": 0,
+      "movementType": "linear",
+      "velocityX": 0,
+      "velocityZ": 1,
+      "speed": 3,
+      "lifetime": 8
+    },
+    {
+      "spawnTime": 1,
+      "targetType": 0,
+      "startX": 0,
+      "startZ": 0,
+      "movementType": "linear",
+      "velocityX": 0,
+      "velocityZ": 1,
+      "speed": 3,
+      "lifetime": 8
+    },
+    {
+      "spawnTime": 2,
+      "targetType": 0,
+      "startX": 3,
+      "startZ": 0,
+      "movementType": "linear",
+      "velocityX": 0,
+      "velocityZ": 1,
+      "speed": 3,
+      "lifetime": 8
+    },
+    {
+      "spawnTime": 5,
+      "targetType": 0,
+      "startX": -3,
+      "startZ": 0,
+      "movementType": "sine",
+      "velocityX": 0,
+      "velocityZ": 1,
+      "speed": 2,
+      "amplitude": 2,
+      "frequency": 2,
+      "lifetime": 10
+    },
+    {
+      "spawnTime": 6,
+      "targetType": 0,
+      "startX": 0,
+      "startZ": 0,
+      "movementType": "linear",
+      "velocityX": 0,
+      "velocityZ": 1,
+      "speed": 4,
+      "lifetime": 8
+    },
+    {
+      "spawnTime": 7,
+      "targetType": 0,
+      "startX": 3,
+      "startZ": 0,
+      "movementType": "zigzag",
+      "velocityX": 0,
+      "velocityZ": 1,
+      "speed": 2,
+      "frequency": 1,
+      "lifetime": 10
+    }
+  ]
+}
